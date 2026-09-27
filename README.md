@@ -86,8 +86,8 @@ Before running the project, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sr-hridoy/Final_Project-SAD_61-A-.git
-cd Final_Project-SAD_61-A-
+git clone https://github.com/sr-hridoy/hospital-patient-manager.git
+cd hospital-patient-manager
 
 ### 2. Install Dependencies
 
